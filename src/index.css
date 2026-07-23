@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@theme {
+  --color-pine: #1f5c4d;
+  --color-pine-2: #2e7d63;
+  --color-spring: #4fa88a;
+  --color-mist: #eaf2ee;
+  --color-sun: #e8963f;
+  --color-sun-soft: #f4b76a;
+  --color-ink: #243a34;
+  --color-ink-soft: #516b62;
+  --color-paper: #f7f9f6;
+  --color-line: #d9e6df;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "PingFang SC", "Microsoft YaHei", "Hiragino Sans GB", sans-serif;
+  background: var(--color-paper);
+  color: var(--color-ink);
+}
+
+@keyframes fade {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: none; }
+}
+
+.animate-fade {
+  animation: fade 0.5s ease;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.animate-spin-slow {
+  animation: spin 1s linear infinite;
+}
